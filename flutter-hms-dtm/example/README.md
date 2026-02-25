@@ -32,7 +32,7 @@ Creating an app in AppGallery Connect is required in order to communicate with H
       // Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html). You may need to change the package name on AndroidManifest.xml and MainActivity.java respectively.
       // The Application ID here should match with the Package Name on the AppGalleryConnect.
         applicationId "<package_name>"
-        minSdkVersion 19
+        minSdkVersion 23
       <!-- Other configurations ... -->
   }
   ```

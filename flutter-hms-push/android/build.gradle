@@ -24,13 +24,13 @@ rootProject.allprojects {
 apply plugin: "com.android.library"
 
 android {
-    compileSdkVersion 33
+    compileSdkVersion 35
     if (project.android.hasProperty("namespace")) {
         namespace 'com.huawei.hms.flutter.push'
     }
     defaultConfig {
-        minSdkVersion 19
-        targetSdkVersion 33
+        minSdkVersion 23
+        targetSdkVersion 35
     }
 
     lintOptions {
