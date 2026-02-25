@@ -38,6 +38,6 @@ android {
 }
 
 dependencies {
-    implementation 'com.huawei.hms:hwid:6.12.0.300'
+    implementation 'com.huawei.hms:hwid:6.14.0.300'
 
 }
