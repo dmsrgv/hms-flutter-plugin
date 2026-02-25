@@ -5,7 +5,11 @@ buildscript {
     repositories {
         google()
         mavenCentral()
-        maven { url 'https://developer.huawei.com/repo/' }
+        maven { url "https://developer.huawei.com/repo/" }
+    }
+
+    dependencies {
+        classpath "com.android.tools.build:gradle:8.2.2"
     }
 }
 
@@ -20,7 +24,9 @@ rootProject.allprojects {
 apply plugin: 'com.android.library'
 
 android {
-    namespace 'com.huawei.hms.flutter.account'
+    if (project.android.hasProperty("namespace")) {
+        namespace 'com.huawei.hms.flutter.account'
+    }
     compileSdkVersion 35
     buildToolsVersion "31.0.0"
 
@@ -32,8 +38,8 @@ android {
         disable 'InvalidPackage'
     }
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_11
-        targetCompatibility JavaVersion.VERSION_11
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
 }
 
