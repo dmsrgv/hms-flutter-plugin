@@ -111,7 +111,7 @@ public class HwSmsManager implements MethodChannel.MethodCallHandler {
     }
     
     private void obtainHashCode(MethodCall call, @NonNull MethodChannel.Result result) {
-        String packageName = AGConnectServicesConfig.fromContext(activity.getApplicationContext()).getString("client/package_name");
+        String packageName = activity.getApplicationContext().getPackageName();
         if (packageName != null) {
             MessageDigest messageDigest = createMessageDigest();
             String signature = getSignature(activity.getApplicationContext(), packageName);
