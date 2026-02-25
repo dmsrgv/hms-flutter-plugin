@@ -24,7 +24,7 @@ rootProject.allprojects {
 apply plugin: 'com.android.library'
 
 android {
-    compileSdkVersion 35
+    compileSdkVersion 36
     buildToolsVersion "31.0.0"
 
     if (project.android.hasProperty("namespace")) {
@@ -38,7 +38,7 @@ android {
 
     defaultConfig {
         minSdkVersion 23
-        targetSdkVersion 35
+        targetSdkVersion 36
     }
 
     lintOptions {
